@@ -1,0 +1,14 @@
+body{
+    background-color: gray;
+}
+.row{
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+}
+.girl{
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
